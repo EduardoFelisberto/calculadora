@@ -1,0 +1,85 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif; 
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    background: linear-gradient(to right, #304352, #d7d2cc); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.calculator {
+    display: flex;
+    flex-direction: column;
+    background-color: #333; 
+    border-radius: 10px;
+    overflow: hidden;
+    width: 300px; 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); 
+}
+
+.display {
+    background-color: #000;
+    color: #fff;
+    padding: 10px;
+    text-align: right;
+    word-wrap: break-word; 
+    word-break: break-all;
+}
+
+.display .previous-operand {
+    font-size: 1.5rem;
+    color: rgba(255, 255, 255, 0.75);
+    min-height: 1.5rem;
+}
+
+.display .current-operand {
+    font-size: 2.5rem;
+    min-height: 2.5rem;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px; 
+}
+
+button {
+    cursor: pointer;
+    font-size: 1.5rem;
+    border: none;
+    outline: none;
+    padding: 20px;
+    background-color: #555; 
+    color: #fff;
+    transition: background-color 0.1s;
+}
+
+button:hover {
+    background-color: #777;
+}
+
+.span-two {
+    grid-column: span 2;
+}
+
+.equals-button {
+    background-color: #2196F3; 
+}
+
+.equals-button:hover {
+    background-color: #0d79cc;
+}
+
+[data-operation] {
+    background-color: #f90; 
+}
+
+[data-operation]:hover {
+    background-color: #cc8400;
+}
